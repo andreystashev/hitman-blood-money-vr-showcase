@@ -1,5 +1,15 @@
 # Changelog
 
+## Alpha 6 — 0.1.8.175
+
+- Add experimental D3D9On12 GPU frame transfer for gameplay and scope images. Original remains the default; DXVK and D3D9On12 remain optional.
+- Render both eyes from one game update and retain complete compositor pairs while a new pair is incomplete.
+- Recover transient GPU backpressure and bounded missing right-eye camera roots; fix shared-frame ownership across mono/stereo transitions.
+- Add optional full-pair/native-pass timing. Snap turn and performance recording remain off by default.
+- Reset mod and launcher settings during installation, as in Alpha 5.
+
+Validation: 223 local checks passed. Meta is the primary headset test route for the new renderer path; full campaign and other-runtime coverage remains incomplete. See the [Alpha 6 release notes](https://github.com/andreystashev/hitman-blood-money-vr-showcase/releases/tag/v0.1.8.175-alpha.6).
+
 ## Alpha 5 — 0.1.8.174
 
 - Preserve source-frame dimensions through VR capture/transport up to 4096×4096 per eye, with proportional reduction for larger frames.

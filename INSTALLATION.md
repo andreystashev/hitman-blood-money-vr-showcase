@@ -5,7 +5,7 @@ Use the original PC game, not Reprisal. Launch it normally once. Steam is the pr
 ## Install and launch
 
 1. Connect your headset through Quest Link/Air Link, Virtual Desktop/VDXR or your selected SteamVR/OpenXR connection. Wake both controllers; install the required PC runtime separately.
-2. Download **BloodMoneyVR-0.1.8.174-Setup.exe** from [Alpha 5](https://github.com/andreystashev/hitman-blood-money-vr-showcase/releases/tag/v0.1.8.174-alpha.5).
+2. Download **BloodMoneyVR-0.1.8.175-Setup.exe** from [Alpha 6](https://github.com/andreystashev/hitman-blood-money-vr-showcase/releases/tag/v0.1.8.175-alpha.6).
 3. Run Setup and select the detected game or browse to `HitmanBloodMoney.exe`.
 4. Choose a writable mod folder separate from the game directory. Game files are not replaced.
 5. Close the ordinary game. Open **Blood Money VR Settings**, select the matching connection and game, then click **Save & play**. The Steam edition starts through Steam.
@@ -30,11 +30,11 @@ Open **Blood Money VR Settings** from the desktop or Start menu, or run `Setting
 
 **Physical crouching and Snap turn are disabled by default.** Automatic reload and the Experimental physical combat options are enabled. Physical magazine reloads and body pouches remain disabled. Disable **Automatic reload** if you want empty magazines to wait for the reload button. With physical crouching off, use B. For seated play, sit and recenter with F7 or a held right-stick click.
 
-The default game renderer is **Original**. Optional **DXVK** is selected in Settings independently of the headset connection. Enable **Snap turn** under Modifiers if desired; its angle is configured by `hands.ini` → `[Input] SnapTurnDegrees=45` (5–180). Performance recording is disabled by default.
+The default game renderer is **Original**. Optional **DXVK** and experimental **D3D9On12** are selected in Settings independently of the headset connection. Supported D3D9On12 configurations use GPU transfer for gameplay and scopes; incompatible configurations fall back to CPU. Same-update stereo is enabled in this alpha. For troubleshooting, set camera.ini → [Rendering] SameFrameStereoProbe=0 for sequential eyes or GPUTransport=0 for CPU transfer. Enable **Snap turn** under Modifiers if desired; its angle is configured by `hands.ini` → `[Input] SnapTurnDegrees=45` (5–180). Performance recording is disabled by default.
 
 ## Before playing
 
-**Disable in-game V-Sync.** The mod renders the eyes on alternating game frames: at 60 game FPS, each eye receives only 30 new frames per second. Higher game frame rates help make the headset view smoother.
+**Disable in-game V-Sync.** This alpha renders two eye passes from one game update during supported gameplay. Each eye still requires its own render pass: game FPS, fresh stereo-pair frequency and headset refresh rate are different measurements. Incomplete pairs keep the previous complete image; persistent render failures can fall back to alternating eyes.
 
 Hold the right grip before closing inventory and keep it held to retain the selected item. Hold X/Y to select actions in the menus beside your hand, then release to confirm. See [Controls](CONTROLS.md).
 
@@ -66,4 +66,4 @@ Rerun Setup to change the selected game. Uninstall through Windows Installed App
 
 A SHA256 file is provided beside Setup. Compare it with PowerShell's `Get-FileHash -Algorithm SHA256`. The alpha is unsigned; use files from this repository's release page.
 
-See the [Alpha 5 release notes](https://github.com/andreystashev/hitman-blood-money-vr-showcase/releases/tag/v0.1.8.174-alpha.5) and [changelog](CHANGELOG.md). The ZIP contains the same installer and English instructions; it is not a portable game installation.
+See the [Alpha 6 release notes](https://github.com/andreystashev/hitman-blood-money-vr-showcase/releases/tag/v0.1.8.175-alpha.6) and [changelog](CHANGELOG.md). The ZIP contains the same installer and English instructions; it is not a portable game installation.

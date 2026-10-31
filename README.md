@@ -2,9 +2,9 @@
 
 An unofficial VR mod for the **original 2006 PC version of Hitman: Blood Money**. Play with head tracking, motion-controller aiming, tracked hands and physical item handling.
 
-**Alpha 5 — 0.1.8.174.** Full-resolution VR capture, optional snap turning, and a fix for Settings taking focus after Save & play. Original remains the default renderer; DXVK is optional. Snap turn and performance recording are disabled by default. This remains an experimental alpha; mission and hardware coverage is incomplete. [Release notes](https://github.com/andreystashev/hitman-blood-money-vr-showcase/releases/tag/v0.1.8.174-alpha.5).
+**Alpha 6 — 0.1.8.175.** Improved stereo frame pacing, two eye renders from one game update, and experimental D3D9On12 GPU frame transfer for gameplay and scopes. Original remains the default renderer; DXVK and D3D9On12 are optional. Snap turn and performance recording are off by default. Mission and hardware coverage remains incomplete. [Release notes](https://github.com/andreystashev/hitman-blood-money-vr-showcase/releases/tag/v0.1.8.175-alpha.6).
 
-[Download Alpha 5](https://github.com/andreystashev/hitman-blood-money-vr-showcase/releases/tag/v0.1.8.174-alpha.5) · [Installation](INSTALLATION.md) · [Controls](CONTROLS.md) · [Known issues](STATUS.md) · [Report a bug](https://github.com/andreystashev/hitman-blood-money-vr-showcase/issues/new/choose)
+[Download Alpha 6](https://github.com/andreystashev/hitman-blood-money-vr-showcase/releases/tag/v0.1.8.175-alpha.6) · [Installation](INSTALLATION.md) · [Controls](CONTROLS.md) · [Known issues](STATUS.md) · [Report a bug](https://github.com/andreystashev/hitman-blood-money-vr-showcase/issues/new/choose)
 
 ## Features
 
@@ -19,7 +19,7 @@ The default profile uses **ordinary button reloads with automatic empty-magazine
 
 ## Resolution and turning
 
-The VR capture and transport preserve the game's source dimensions up to **4096×4096 per eye**; larger sources are reduced proportionally. Set resolution in the game. The final headset image also depends on runtime scaling and streaming quality. **Original** is the default game renderer; optional **DXVK** is selected independently of the headset connection in Settings.
+The VR capture and transport preserve the game's source dimensions up to **4096×4096 per eye**; larger sources are reduced proportionally. Set resolution in the game. The final headset image also depends on runtime scaling and streaming quality. **Original** is the default game renderer; optional **DXVK** and experimental **D3D9On12** are selected independently of the headset connection in Settings. Supported D3D9On12 configurations use GPU frame transfer, including scope frames; Original/DXVK use CPU transfer. Set camera.ini → [Rendering] GPUTransport=0 to disable GPU transfer, or SameFrameStereoProbe=0 for sequential eyes.
 
 Enable **Snap turn** in Settings → Modifiers for stepped right-stick turning. The default angle is 45°, configurable in `hands.ini` under `[Input]` with `SnapTurnDegrees` (5–180). Return the stick to center between turns. It also works during reload animations.
 
@@ -40,7 +40,7 @@ The Meta path does not require SteamVR. This mod is **not for Blood Money — Re
 
 ## Get started
 
-1. Download **BloodMoneyVR-0.1.8.174-Setup.exe** from Releases, not GitHub's automatic source-code archives.
+1. Download **BloodMoneyVR-0.1.8.175-Setup.exe** from Releases, not GitHub's automatic source-code archives.
 2. Launch the normal game once, then close it. Connect your headset and wake both controllers.
 3. Run Setup, select `HitmanBloodMoney.exe`, and choose a separate writable mod folder.
 4. Open **Blood Money VR Settings**, select your connection and game, then click **Save & play**. For Steam Link, select **SteamVR**: the launcher opens SteamVR if needed and checks the connected headset before starting the game. For later launches, use **Blood Money VR**. Keep the game window focused and close the VR desktop/dashboard overlay.
@@ -58,7 +58,7 @@ Open **Blood Money VR Settings** on the desktop or in Start, or run `Settings-Bl
 
 ## Before playing
 
-- **Disable in-game V-Sync.** The mod renders the eyes on alternating game frames: at 60 game FPS, each eye receives only 30 new frames per second. Higher game frame rates help make the headset view smoother.
+- **Disable in-game V-Sync.** This alpha renders two eye passes from one game update during supported gameplay. Each eye still requires its own render pass: game FPS, fresh stereo-pair frequency and headset refresh rate are different measurements. Incomplete pairs keep the previous complete image; persistent render failures can fall back to alternating eyes.
 - **Keep grip held when closing inventory** to keep the selected item in your hand; releasing grip drops it.
 - **Hold X/Y** for menus beside your hand, select with right stick up/down, then release X/Y to confirm.
 - Movement direction can behave incorrectly on ledges, while passing through windows or climbing pipes; behavior may vary by headset/setup. These sections still need work.
