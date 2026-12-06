@@ -2,9 +2,9 @@
 
 An unofficial VR mod for the **original 2006 PC version of Hitman: Blood Money**. Play with head tracking, motion-controller aiming, tracked hands and physical item handling.
 
-**Alpha 6 — 0.1.8.175.** Improved stereo frame pacing, two eye renders from one game update, and experimental D3D9On12 GPU frame transfer for gameplay and scopes. Original remains the default renderer; DXVK and D3D9On12 are optional. Snap turn and performance recording are off by default. Mission and hardware coverage remains incomplete. [Release notes](https://github.com/andreystashev/hitman-blood-money-vr-showcase/releases/tag/v0.1.8.175-alpha.6).
+**Alpha 7 — 0.1.8.177.** Optional human shield grabs and physical reloading, an inventory wheel, stock HUD widgets, more first-person interactions and improved stereo delivery. [Release notes](https://github.com/andreystashev/hitman-blood-money-vr-showcase/releases/tag/v0.1.8.177-alpha.7).
 
-[Download Alpha 6](https://github.com/andreystashev/hitman-blood-money-vr-showcase/releases/tag/v0.1.8.175-alpha.6) · [Installation](INSTALLATION.md) · [Controls](CONTROLS.md) · [Known issues](STATUS.md) · [Report a bug](https://github.com/andreystashev/hitman-blood-money-vr-showcase/issues/new/choose)
+[Download Alpha 7](https://github.com/andreystashev/hitman-blood-money-vr-showcase/releases/tag/v0.1.8.177-alpha.7) · [Installation](INSTALLATION.md) · [Controls](CONTROLS.md) · [Known issues](STATUS.md) · [Report a bug](https://github.com/andreystashev/hitman-blood-money-vr-showcase/issues/new/choose)
 
 ## Features
 
@@ -15,7 +15,7 @@ An unofficial VR mod for the **original 2006 PC version of Hitman: Blood Money**
 - Hand-adjacent action/item menus, inventory, map and briefing.
 - Adapted mission interactions, outfit changes, body handling and scripted cameras.
 
-The default profile uses **ordinary button reloads with automatic empty-magazine reload enabled**, plus independent grip selection for each hand in inventory. **Physical crouching and Snap turn are off by default.** Experimental combat modifiers can be changed separately in Settings. Physical magazine reloads, body pouches and debug weapon grants remain disabled. Individual grips and scripted actions can still behave incorrectly.
+The default profile uses ordinary button and automatic empty-magazine reloads. The in-game inventory wheel is available from the Y action list. Physical reload, human shield grab, right-stick inventory, snap turn and physical crouching are optional. Default and optional controls are documented in [Controls](CONTROLS.md).
 
 ## Resolution and turning
 
@@ -40,7 +40,7 @@ The Meta path does not require SteamVR. This mod is **not for Blood Money — Re
 
 ## Get started
 
-1. Download **BloodMoneyVR-0.1.8.175-Setup.exe** from Releases, not GitHub's automatic source-code archives.
+1. Download **BloodMoneyVR-0.1.8.177-Setup.exe** from Releases, not GitHub's automatic source-code archives.
 2. Launch the normal game once, then close it. Connect your headset and wake both controllers.
 3. Run Setup, select `HitmanBloodMoney.exe`, and choose a separate writable mod folder.
 4. Open **Blood Money VR Settings**, select your connection and game, then click **Save & play**. For Steam Link, select **SteamVR**: the launcher opens SteamVR if needed and checks the connected headset before starting the game. For later launches, use **Blood Money VR**. Keep the game window focused and close the VR desktop/dashboard overlay.
@@ -59,8 +59,8 @@ Open **Blood Money VR Settings** on the desktop or in Start, or run `Settings-Bl
 ## Before playing
 
 - **Disable in-game V-Sync.** This alpha renders two eye passes from one game update during supported gameplay. Each eye still requires its own render pass: game FPS, fresh stereo-pair frequency and headset refresh rate are different measurements. Incomplete pairs keep the previous complete image; persistent render failures can fall back to alternating eyes.
-- **Keep grip held when closing inventory** to keep the selected item in your hand; releasing grip drops it.
-- **Hold X/Y** for menus beside your hand, select with right stick up/down, then release X/Y to confirm.
+- **Keep grip held when closing the wheel** to keep the selected item. Release grip inside the wheel to return concealable equipment.
+- **Hold Y** for the action list beside your hand, select with right stick up/down, then release Y to confirm.
 - Movement direction can behave incorrectly on ledges, while passing through windows or climbing pipes; behavior may vary by headset/setup. These sections still need work.
 
 ## Feedback

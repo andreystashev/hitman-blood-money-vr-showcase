@@ -1,141 +1,58 @@
-# Controls and first steps
+# Controls
 
-These controls describe the default Alpha 5 profile (0.1.8.174) with Meta Touch controllers. Physical crouching and Snap turn are disabled by default. Experimental combat modifiers can be changed separately in Settings. Physical magazine reloads and body pouches remain disabled.
+These are the Alpha 7 controls on a Touch-style controller. Button labels can differ on other controllers.
 
-## Before playing
-
-1. **Disable V-Sync in the game.** The mod renders the left and right eyes on alternating game frames. At 60 game FPS, each eye receives only 30 new frames per second, so a higher game frame rate helps the headset view feel smoother.
-2. Connect your headset, wake both controllers, and launch using the **Blood Money VR** shortcut.
-3. Close the VR desktop/dashboard overlay and keep the game window focused.
-4. After loading a mission, face forward and **hold the right stick button for about 0.65 seconds** to recenter.
-
-## Movement and looking
+## Movement and menus
 
 | Input | Action |
 | --- | --- |
-| Left stick | Walk and strafe relative to your viewing direction |
-| Click left stick | Toggle running; disabled while moving a body |
-| Right stick left/right | Smooth turn, or stepped turning when Snap turn is enabled |
-| B | Toggle crouching |
-| Physically crouch | Crouch only when the Physical crouching modifier is enabled; off by default |
-| Hold right stick button for about 0.65 seconds | Recenter while facing forward |
+| Left stick | Walk and strafe |
+| Left stick click | Toggle running |
+| Right stick left/right | Turn. Enable **Snap turn** for stepped rotation |
+| B | Toggle crouch |
+| Hold the right stick click for about 0.65 seconds | Recenter while facing forward |
+| Left Menu | Pause or go back |
+| Tap Y | Perform the action shown beside your hand |
+| Hold Y, move the right stick up/down, release Y | Open, browse and confirm an action |
+| Grip | Pick up and hold an item. Release to drop. Swing and release to throw |
+| Trigger on the weapon hand | Fire |
+| Free-hand grip at a supported fore-end | Steady a long gun with both hands |
 
-**Snap turn:** enable it in Settings → Modifiers. Set the angle in `hands.ini`, under `[Input]`, with `SnapTurnDegrees=45` (5–180 degrees). Return the stick to center between turns. Turning remains available during reload animations. Smooth turning remains the default.
+The main menu appears on a panel. Load a mission for the stereo gameplay view. In ordinary game menus, use the left stick to navigate, A to confirm and B to go back. On ledges, the stick's left and right follow the character's position along the wall.
 
-**Traversal:** the first-person wall-hug camera faces outward, and horizontal input follows the displayed left/right direction. Observer cameras choose clear viewpoints where possible. Mission-specific climbing/window transitions still need wider testing; save before these sections.
+## Inventory and shoulder holsters
 
-## Picking up, holding and throwing items
+1. Hold **Y** and move the right stick up to highlight **Inventory** at the top of the action list. Keep Y held while using the wheel.
+2. Move the right stick left/right to browse. Press **Grip** on the hand that should receive the highlighted usable item. The item comes into that hand as you select it.
+3. Release that grip inside the wheel to put a concealable item back. To leave with an item in hand, keep its grip held and release **Y**.
+4. Outside the wheel, reach behind the matching shoulder and release Grip in the holster zone to store a concealable item. Reach back with an empty hand and press Grip to retrieve the last item stored on that side.
 
-**Grip is a hold button: keep it squeezed for as long as you want to hold an item.**
+Items that cannot be equipped have no Grip prompt. Non-concealable equipment generally drops on release. The optional **Right stick inventory** modifier restores the original inventory to a short right-stick click.
 
-- Move your hand near an item and squeeze **grip** to pick it up.
-- Keep that hand's **grip held** to retain it.
-- Release grip to drop it.
-- Move your hand and release grip to throw it.
-- To support a long gun with your other hand, bring that hand near the fore-end and hold its grip.
+## Reloading and optics
 
-## Choose equipment independently for both hands
+The default uses button reload and automatically reloads an empty magazine when reserve ammunition is available. Press **A** for an ordinary right-hand reload.
 
-1. Short-click the right stick to open inventory. Browse with right stick left/right.
-2. Squeeze and **hold** the grip of the hand that should receive the highlighted item.
-3. Keep that grip held while browsing. Select another item with the other grip if desired. Left/right markers show the pending hand choices.
-4. Short-click the right stick again to close; keep the chosen grips held.
+To handle ammunition physically, turn on **Physical reload** under **Modifiers**.
 
-To stow an item, open inventory while holding it, release that hand's grip **inside inventory**, then close. Releasing grip outside inventory drops it instead. Non-concealable weapons are dropped rather than stowed. Opening and closing without changing a hand preserves its item.
+1. Tap **A** to eject the right-hand magazine or **X** for the left-hand weapon.
+2. Use the free hand to Grip a replacement from a belt-side ammo pouch and seat it in the weapon.
+3. Work the slide, charging handle or pump when needed. Holding the corresponding reload button also operates supported mechanisms.
+4. Follow the weapon's prompt for revolvers, tube-fed guns and break-action guns. The chamber and ammunition supply are tracked separately.
 
-A single item instance cannot be held twice. Choosing an already-held item transfers it between hands. Optional native draw/holster animations run sequentially, one hand at a time; normal tracked control resumes after they finish.
+Bring a supported optic toward your eye to use it. The **Native crosshair** modifier displays the game's reticles, with the appropriate type for each hand.
 
-**Painkillers and adrenaline:** highlight the item, hold the chosen hand's grip and close inventory. The game applies a dose directly; it does not become a held item, and your weapon is retained. Release grip before closing to cancel the selection.
+## Human shield
 
-## X/Y menus — hold, select, release
+Turn on **Human shield grab** under **Modifiers**. Approach an eligible standing character from behind, reach toward their upper back and squeeze Grip with a free hand. Keep that grip held to restrain them. Use the other hand for equipment and release the restraining grip when ready to let go. **Hold Y** to open the inventory wheel directly while holding a shield.
 
-These menus appear **beside your hand**, rather than as a large panel in front of your face.
+## Options and troubleshooting
 
-| Input | Menu |
-| --- | --- |
-| Hold X | Nearby contextual actions, such as doors and lifts |
-| Hold Y | Item/personal menu, including map, briefing and health/alarm/ammunition information |
+Open **Blood Money VR Settings → Modifiers** or **Options → VR Modifiers** in the game. **Physical reload**, **Human shield grab**, **Right stick inventory**, **Physical crouching** and **Snap turn** are off in the supplied profile. If a modifier says **After restart**, restart the game after changing it.
 
-To use either menu:
+- **F6** opens VR options in a menu or while paused. Holding both stick buttons in a menu is the controller shortcut.
+- **F7** recenters. **F9** toggles headset output. **F11** toggles tracked hands and VR controls.
+- For seated play, sit comfortably and recenter. Use **B** for crouching with physical crouching off.
+- If the view looks choppy, check game focus and close the VR dashboard. Compare renderers through Settings if needed.
 
-1. **Press and keep holding X or Y** to open the menu.
-2. While still holding the button, move the **right stick up/down** to highlight an option.
-3. **Release X or Y to confirm** the highlighted option.
-4. For another menu or a nested selection, fully release the button, then press and hold it again.
-
-Choose **CANCEL** or move the left stick to cancel.
-
-**Do not release X/Y while browsing:** releasing the button confirms the current selection.
-
-## Weapons and reloading
-
-| Input | Action |
-| --- | --- |
-| Trigger on the hand holding a weapon | Fire; original button attack for melee tools |
-| A, on release | Reload the right-hand weapon |
-| Bring a supported optic to your eye | Enter scope/binocular view |
-
-- Keep **grip held while aiming and firing**, or you will drop the weapon.
-- If your only firearm is in your left hand, **transfer it to the right hand before reloading**.
-- **Automatic reload is on by default:** an empty magazine reloads when reserve ammunition is available. Disable **Automatic reload** in Settings → Modifiers to wait for A instead. Ordinary A reload remains available; physical magazine handling is disabled.
-
-## Physical combat — Experimental modifiers
-
-- **Punch knockouts:** hold grip with an empty hand for intentional physical strikes. Head hits can knock out; body hits react, deal small nonlethal damage and accumulate a knockout.
-- **Gun butt strikes:** physical firearm strikes use the same nonlethal head/body principle.
-- **Physical melee weapons:** blade swings retain lethal damage. Native trigger attacks remain available through their separate modifier.
-- **Thrown object hits:** non-blade guns, mines, magazines and props use nonlethal head/body handling. Native blade throws retain their normal behavior.
-- **Coins** keep the game's distraction behavior and are excluded from the mod's added hit/damage/knockout logic.
-
-These mechanics need wider mission testing; disable their checkboxes in **Experimental** if unwanted. The latest delayed recognition of an attacker by a civilian still needs a dedicated manual report-to-guard test. Do not assume every witness/report path is correct.
-
-A fiber wire held in the right hand accepts that hand's trigger without a second grip. While crouching at an ordinary unlocked door, the action menu offers **Open Door** as well as the keyhole action.
-
-## Pause, ordinary menus and settings
-
-| Input | Action |
-| --- | --- |
-| Left controller Menu button | Pause/back |
-| Left stick in ordinary menus | Navigate |
-| A in ordinary menus | Confirm |
-| B in ordinary menus | Back |
-| X on result screens | Continue |
-| A/X during movies | Skip when the game allows it |
-
-To open **VR settings**, pause the game, then hold **both stick buttons for about 0.65 seconds**.
-
-### Keyboard shortcuts
-
-| Key | Action |
-| --- | --- |
-| F6 | Open VR options while paused/in a menu |
-| F7 | Recenter |
-| F9 | Toggle headset output |
-| F11 | Toggle tracked hands and VR controls |
-
-## If something behaves unexpectedly
-
-| Problem | What to try |
-| --- | --- |
-| Item falls after inventory | Squeeze and hold the grip of the desired hand on its highlighted item, then keep it held while closing inventory. |
-| X/Y menu closes too soon | Keep the button held while browsing; release only to confirm. |
-| View or hands feel offset | Face forward and hold the right stick button for about 0.65 seconds to recenter. |
-| Headset view feels choppy | Check that V-Sync is disabled and the game window stays focused. |
-| Movement direction feels wrong during climbing or traversal | Recenter before entry; if it persists on Alpha 5, report the exact location and headset/setup. |
-| Item falls even with grip held | Report the item and exact steps — this may be a bug. |
-
-See [Installation](INSTALLATION.md) for setup and [Troubleshooting](TROUBLESHOOTING.md) for logs and diagnostics.
-
-## Change modifiers and play seated
-
-1. Open **Blood Money VR Settings** on the desktop or in Start, or run `Settings-BloodMoney-VR.cmd` in the installed mod folder.
-2. Open **Modifiers**, then choose **Verified** or **Experimental**. Read the description beside each checkbox and change the options you want.
-3. **Save & play** saves both pages and launches. **Save** saves only the current page. Restart an already-running game to apply changes.
-
-For example, turn **Automatic reload** off for button-only reloads; turn **Physical crouching** on to crouch by lowering the headset. Physical magazine reloads are a separate unfinished feature and remain off.
-
-For seated play, sit comfortably and recenter with F7 or the held right-stick click. With Physical crouching off, B controls crouching while your head remains tracked. No separate seated-mode INI edit is needed. Recenter again after switching between sitting and standing.
-
-**Installing, updating or reinstalling resets all seven mod INIs to the release defaults**, including these modifier choices and calibration. Setup also creates fresh launcher settings with the selected game/language, Auto connection and Original renderer. Check your connection choice again afterward. See [Installation](INSTALLATION.md) before updating. Weapon-specific support grips can still be imperfect.
-
-Turn the right palm toward your face for the Y reminder. Hold Y to see contextual controls for both hands. During supported third-person actions, a short inventory-stick click cycles camera presets.
+See [Installation](INSTALLATION.md) for setup and [Known issues](STATUS.md) for current limitations.

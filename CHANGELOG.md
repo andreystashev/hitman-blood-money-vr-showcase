@@ -1,5 +1,15 @@
 # Changelog
 
+## Alpha 7 — 0.1.8.177
+
+- Add optional human shield grabs and physical reloading for supported weapons.
+- Restore stock action widgets and weapon reticles, with binocular subtitles and independent reticle types for both hands.
+- Add a hand-following inventory wheel, shoulder holsters and unified Place/Retrieve prompts for everyday containers.
+- Use first-person cameras for more scripted actions and stabilize the elevator hatch climb.
+- Improve OpenXR pair delivery, recenter recovery and audio polling.
+
+See the [Alpha 7 release notes](RELEASE-NOTES-0.1.8.177.md) and updated [controls](CONTROLS.md).
+
 ## Alpha 6 — 0.1.8.175
 
 - Add experimental D3D9On12 GPU frame transfer for gameplay and scope images. Original remains the default; DXVK and D3D9On12 remain optional.
