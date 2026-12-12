@@ -2,7 +2,7 @@
 
 This update focuses on Steam Link/SteamVR startup, OpenXR controller pointing, stereo frame pairing and headset audio. The settings launcher and the Alpha 3 gameplay/modifier profile remain available.
 
-[Download Alpha 4](https://github.com/andreystashev/hitman-blood-money-vr-showcase/releases/tag/v0.1.8.173-alpha.4) · [Installation](INSTALLATION.md) · [Controls](CONTROLS.md) · [Troubleshooting](TROUBLESHOOTING.md)
+[Download Alpha 4](https://github.com/andreystashev/hitman-blood-money-vr/releases/tag/v0.1.8.173-alpha.4) · [Installation](INSTALLATION.md) · [Controls](CONTROLS.md) · [Troubleshooting](TROUBLESHOOTING.md)
 
 ## Install or update
 

@@ -59,7 +59,7 @@ See the [Alpha 7 release notes](RELEASE-NOTES-0.1.8.177.md) and updated [control
 - Add optional full-pair/native-pass timing. Snap turn and performance recording remain off by default.
 - Reset mod and launcher settings during installation, as in Alpha 5.
 
-Validation: 223 local checks passed. Meta is the primary headset test route for the new renderer path; full campaign and other-runtime coverage remains incomplete. See the [Alpha 6 release notes](https://github.com/andreystashev/hitman-blood-money-vr-showcase/releases/tag/v0.1.8.175-alpha.6).
+Validation: 223 local checks passed. Meta is the primary headset test route for the new renderer path; full campaign and other-runtime coverage remains incomplete. See the [Alpha 6 release notes](https://github.com/andreystashev/hitman-blood-money-vr/releases/tag/v0.1.8.175-alpha.6).
 
 ## Alpha 5 — 0.1.8.174
 

@@ -5,7 +5,7 @@ Use the original PC game, not Reprisal. Launch it normally once. Steam is the pr
 ## Install and launch
 
 1. Connect your headset through Quest Link/Air Link, Virtual Desktop/VDXR or your selected SteamVR/OpenXR connection. Wake both controllers; install the required PC runtime separately.
-2. Download **BloodMoneyVR-0.1.8.181-Setup.exe** from [Beta 0.1](https://github.com/andreystashev/hitman-blood-money-vr-showcase/releases/tag/v0.1.8.181-beta.1).
+2. Download **BloodMoneyVR-0.1.8.181-Setup.exe** from [Beta 0.1](https://github.com/andreystashev/hitman-blood-money-vr/releases/tag/v0.1.8.181-beta.1).
 3. Run Setup and select the detected game or browse to `HitmanBloodMoney.exe`.
 4. Choose a writable mod folder separate from the game directory. Game files are not replaced.
 5. Close the ordinary game. Open **Blood Money VR Settings**, select the matching connection and game, then click **Save & play**. The Steam edition starts through Steam.
@@ -66,4 +66,4 @@ Rerun Setup to change the selected game. Uninstall through Windows Installed App
 
 A SHA256 file is provided beside Setup. Compare it with PowerShell's `Get-FileHash -Algorithm SHA256`. The alpha is unsigned; use files from this repository's release page.
 
-See the [Beta 0.1 release notes](https://github.com/andreystashev/hitman-blood-money-vr-showcase/releases/tag/v0.1.8.181-beta.1) and [changelog](CHANGELOG.md). The ZIP contains the same installer and English instructions; it is not a portable game installation.
+See the [Beta 0.1 release notes](https://github.com/andreystashev/hitman-blood-money-vr/releases/tag/v0.1.8.181-beta.1) and [changelog](CHANGELOG.md). The ZIP contains the same installer and English instructions; it is not a portable game installation.

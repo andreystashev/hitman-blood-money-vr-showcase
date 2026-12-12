@@ -24,6 +24,6 @@ Enable **Physical reload** or **Human shield grab** in **Blood Money VR Settings
 
 Close the game and VR helpers, then run `BloodMoneyVR-0.1.8.177-Setup.exe` from the release assets. Setup updates the mod's registered installation and resets its seven configuration files and launcher preferences to the supplied defaults. Reapply personal settings after the update. Game files and saves are preserved.
 
-[Installation](https://github.com/andreystashev/hitman-blood-money-vr-showcase/blob/main/INSTALLATION.md) · [Full controls](https://github.com/andreystashev/hitman-blood-money-vr-showcase/blob/main/CONTROLS.md) · [Known issues](https://github.com/andreystashev/hitman-blood-money-vr-showcase/blob/main/STATUS.md)
+[Installation](https://github.com/andreystashev/hitman-blood-money-vr/blob/main/INSTALLATION.md) · [Full controls](https://github.com/andreystashev/hitman-blood-money-vr/blob/main/CONTROLS.md) · [Known issues](https://github.com/andreystashev/hitman-blood-money-vr/blob/main/STATUS.md)
 
 This is an alpha. Automated and selected in-game checks cover important paths, while some missions, weapon variants, headsets and runtimes still need hands-on testing. Original is the default renderer. DXVK and experimental D3D9On12 are available in Settings.

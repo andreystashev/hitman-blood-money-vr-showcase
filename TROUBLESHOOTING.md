@@ -120,4 +120,4 @@ Run `Collect-Diagnostics.cmd` in the installed mod directory. It creates a local
 
 The report contains selected metrics and file-verification results. Raw logs, full INIs, personal paths, screenshots, saves and dumps are not automatically included. Runtime logs remain under `logs/`.
 
-[Open a bug report](https://github.com/andreystashev/hitman-blood-money-vr-showcase/issues/new/choose).
+[Open a bug report](https://github.com/andreystashev/hitman-blood-money-vr/issues/new/choose).
