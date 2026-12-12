@@ -1,0 +1,4 @@
+# SHA-256 is pinned to the official upstream license bytes.
+vendor/dxvk-x86/LICENSE -text
+
+source-revision.txt export-subst

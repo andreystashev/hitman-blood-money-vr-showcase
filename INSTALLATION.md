@@ -5,7 +5,7 @@ Use the original PC game, not Reprisal. Launch it normally once. Steam is the pr
 ## Install and launch
 
 1. Connect your headset through Quest Link/Air Link, Virtual Desktop/VDXR or your selected SteamVR/OpenXR connection. Wake both controllers; install the required PC runtime separately.
-2. Download **BloodMoneyVR-0.1.8.177-Setup.exe** from [Alpha 7](https://github.com/andreystashev/hitman-blood-money-vr-showcase/releases/tag/v0.1.8.177-alpha.7).
+2. Download **BloodMoneyVR-0.1.8.181-Setup.exe** from [Beta 0.1](https://github.com/andreystashev/hitman-blood-money-vr-showcase/releases/tag/v0.1.8.181-beta.1).
 3. Run Setup and select the detected game or browse to `HitmanBloodMoney.exe`.
 4. Choose a writable mod folder separate from the game directory. Game files are not replaced.
 5. Close the ordinary game. Open **Blood Money VR Settings**, select the matching connection and game, then click **Save & play**. The Steam edition starts through Steam.
@@ -26,11 +26,11 @@ You do not need to add the game to VD or SteamVR. If you want a Steam/SteamVR li
 
 ## Settings and modifiers
 
-Open **Blood Money VR Settings** from the desktop or Start menu, or run `Settings-BloodMoney-VR.cmd` in the installed folder. In **Modifiers**, switch between **Verified** and **Experimental** to find the checkbox you want. Each option has a description. **Save & play** saves both pages and launches the game; **Save** only saves the current page. Restart the game after saving changes.
+Open **Blood Money VR Settings** from the desktop or Start menu, or run `Settings-BloodMoney-VR.cmd` in the installed folder. Gameplay modifiers are in the game's **Options → VR Modifiers** menu. The desktop **Save & play** button saves connection, renderer and game settings, then launches the game.
 
 Physical crouching, Snap turn, Physical reload and Human shield grab are off by default. Enable them in Modifiers. The default uses button and automatic empty-magazine reloads. For seated play, sit and recenter with F7 or a held right-stick click.
 
-The default game renderer is **Original**. Optional **DXVK** and experimental **D3D9On12** are selected in Settings independently of the headset connection. Supported D3D9On12 configurations use GPU transfer for gameplay and scopes; incompatible configurations fall back to CPU. Same-update stereo is enabled in this alpha. For troubleshooting, set camera.ini → [Rendering] SameFrameStereoProbe=0 for sequential eyes or GPUTransport=0 for CPU transfer. Enable **Snap turn** under Modifiers if desired; its angle is configured by `hands.ini` → `[Input] SnapTurnDegrees=45` (5–180). Performance recording is disabled by default.
+The default game renderer is **Original**. **DXVK**, **D3D9On12** and experimental **Original (WGC)** are selected in Settings independently of the headset connection. Supported D3D9On12 configurations use GPU transfer for gameplay and scopes; incompatible configurations fall back to CPU. Same-update stereo is enabled in this beta. For troubleshooting, set camera.ini → [Rendering] SameFrameStereoProbe=0 for sequential eyes or GPUTransport=0 for CPU transfer. Enable **Snap turn** in **Options → VR Modifiers** if desired; its angle is configured by `hands.ini` → `[Input] SnapTurnDegrees=45` (5–180). Performance recording is disabled by default.
 
 ## Before playing
 
@@ -66,4 +66,4 @@ Rerun Setup to change the selected game. Uninstall through Windows Installed App
 
 A SHA256 file is provided beside Setup. Compare it with PowerShell's `Get-FileHash -Algorithm SHA256`. The alpha is unsigned; use files from this repository's release page.
 
-See the [Alpha 7 release notes](https://github.com/andreystashev/hitman-blood-money-vr-showcase/releases/tag/v0.1.8.177-alpha.7) and [changelog](CHANGELOG.md). The ZIP contains the same installer and English instructions; it is not a portable game installation.
+See the [Beta 0.1 release notes](https://github.com/andreystashev/hitman-blood-money-vr-showcase/releases/tag/v0.1.8.181-beta.1) and [changelog](CHANGELOG.md). The ZIP contains the same installer and English instructions; it is not a portable game installation.

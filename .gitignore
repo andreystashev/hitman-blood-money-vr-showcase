@@ -1,0 +1,17 @@
+tools/
+recordings/
+build/
+dist/
+dist-*/
+__pycache__/
+archive/
+trash/
+releases/
+*.zip
+*.log
+*.dmp
+*.bmp
+.env
+.env.*
+.cache-vr*/
+reports-vr*/

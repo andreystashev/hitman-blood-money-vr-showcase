@@ -20,7 +20,7 @@ For connection failures, keep the PC and headset on the same trusted local netwo
 
 ## Settings seem unchanged or the wrong copy starts
 
-Use **Blood Money VR Settings** on the desktop or in Start, or `Settings-BloodMoney-VR.cmd` in the installed folder. Modifier checkboxes are under **Modifiers → Verified / Experimental**. Save, then restart the game.
+Use **Blood Money VR Settings** on the desktop or in Start, or `Settings-BloodMoney-VR.cmd` in the installed folder. Gameplay checkboxes are in **Options → VR Modifiers** in the game.
 
 Every release replaces all seven mod INIs on every install, update and same-version reinstall; old modifier choices, calibration and manual runtime/audio changes do not carry over. Fresh launcher settings use the game and language selected in Setup, Auto connection and Original renderer. Check your connection choice again after updating. Manually copied test folders are separate from the registered installation: check a shortcut's target rather than starting an old test copy.
 

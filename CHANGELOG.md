@@ -1,5 +1,46 @@
 # Changelog
 
+## Beta 0.1
+
+- Fixed several causes of frame-time spikes and improved stereo frame pacing. Optimized frame capture, transfer and recording.
+- Added **Original (WGC)**, an experimental capture path for the original D3D9 renderer using Windows Graphics Capture with a CPU fallback.
+- Refined the wrist inventory and shoulder holsters, including two long-gun slots, duplicate weapon and ammunition handling, and consistent weapon labels.
+- Improved physical reload, human shield interactions and selected first-person action cameras. Physical reload and human shield grabbing are enabled by default.
+- Fixed a Steam crash on mission exit after death and corrected the GPU scaler that caused solid-colour flashes in 1080p recordings.
+- Included the public source, build instructions and desktop settings UI.
+
+### Getting started
+
+Use the installer with a supported copy of the original Windows game. Choose your headset runtime and renderer in **Blood Money VR Settings**. Adjust gameplay settings in the game's **Options → VR Modifiers**.
+
+This is a pre-release. WGC and several gameplay paths are experimental. Performance varies with the level, renderer and headset.
+
+## Blood Money VR 0.1.8.181
+
+- Fix solid-colour flashes in 1080p recordings from high-resolution VR gameplay. The GPU scaler now preserves texture detail across both axes.
+
+## Blood Money VR 0.1.8.180
+
+- Give headset submission priority. Preserve recording time through stalls without feeding repeated frames to the encoder.
+- Use a low-priority CPU encoder for 1080p by default, with optional NVIDIA hardware encoding.
+- Add optional 2160p MP4 output and log the encoder and fresh frame count for each clip.
+
+## Blood Money VR 0.1.8.179
+
+- Record VR gameplay at 1080p and 60 FPS by default. Reduce eye-frame scaling cost and preserve audio sync through loading pauses.
+- Let the Steam game finish native scene cleanup when an effect registration has already disappeared, including on exit after death.
+
+﻿# Blood Money VR 0.1.8.178
+
+- The desktop settings window builds from pinned sources included in the project. Gameplay modifiers remain available from the game's options.
+- Hold Y to see holstered equipment for an empty hand. Worn and held weapons keep their separate slots.
+- Held shotgun shells and revolver rounds share the same pose between stereo views and use the game's lighting.
+- Original (WGC) moves capture-session startup and teardown off the VR frame thread and backs off after capture timeouts. CPU capture remains available.
+- OpenXR status reports the rate of new stereo pairs separately from headset submissions.
+
+## Previous public releases
+
+
 ## Alpha 7 — 0.1.8.177
 
 - Add optional human shield grabs and physical reloading for supported weapons.

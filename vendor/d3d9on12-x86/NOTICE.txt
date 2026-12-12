@@ -1,0 +1,4 @@
+Blood Money VR experimental D3D9On12 selector proxy.
+Built from src/d3d9_on12_probe_proxy.cpp in this repository.
+It loads the Windows D3D9On12 implementation from the system directory.
+No Microsoft runtime binaries are redistributed in this bundle.

@@ -1,0 +1,41 @@
+name: VR Windows validation
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+
+jobs:
+  public-checks:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Cache pinned toolchain
+        id: compiler-cache
+        uses: actions/cache@v4
+        with:
+          path: tools/llvm-mingw-20261006-ucrt-x86_64
+          key: llvm-mingw-${{ runner.os }}-20261006-ucrt-x86_64
+      - name: Install pinned LLVM-MinGW
+        if: steps.compiler-cache.outputs.cache-hit != 'true'
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force tools | Out-Null
+          $archive = Join-Path $env:RUNNER_TEMP 'llvm-mingw.zip'
+          Invoke-WebRequest 'https://github.com/mstorsjo/llvm-mingw/releases/download/20261006/llvm-mingw-20261006-ucrt-x86_64.zip' -OutFile $archive
+          Expand-Archive -LiteralPath $archive -DestinationPath tools
+      - name: Check public source and runtime interfaces
+        shell: pwsh
+        run: |
+          $env:VR_TOOLCHAIN = Join-Path $PWD 'tools/llvm-mingw-20261006-ucrt-x86_64'
+          python scripts/test-vr-workflow.py
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          ./dev-vr.ps1 -Action Check -BuildTarget 'installed.launcher','vr.openxr-host' -Test 'profile.*','settings.launcher*','settings.shared-adapter','render.wgc-ipc','render.openxr-host','render.renderer-switch','audio.route','installer.*' -Jobs 4
+      - name: Save validation reports
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vr-validation-reports
+          path: reports-vr/

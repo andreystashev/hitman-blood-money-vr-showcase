@@ -1,0 +1,9 @@
+{
+  "implementation": "Windows system D3D9On12; this DLL is only the opt-in x86 selector proxy",
+  "source": "src/d3d9_on12_probe_proxy.cpp",
+  "sourceSha256": "516adaa49490a6f98dddeb8c845a7aadf751da66ed4b5c85fb47467ec5374c6a",
+  "buildTarget": "render.on12-proxy.fixture",
+  "compiler": "LLVM-MinGW 20261006 i686",
+  "dllSha256": "c5334b75bb6d3af9d955aa50b7bb38ee93b62265e4fad0c35e7772bd05a149c3",
+  "experimental": true
+}
